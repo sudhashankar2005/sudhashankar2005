@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Add New Student</h1>
+
+    <form method="POST" action="/add">
+
+        <input type="text" name="student_id"
+        placeholder="Student ID" required>
+
+        <input type="text" name="name"
+        placeholder="Student Name" required>
+
+        <input type="number" name="age"
+        placeholder="Age" min="1" required>
+
+        <input type="text" name="branch"
+        placeholder="Branch" required>
+
+        <input type="email" name="email"
+        placeholder="Email" required>
+
+        <input type="tel" name="phone"
+        placeholder="Phone Number" required>
+
+        <button type="submit">Save Student</button>
+
+    </form>
+
+    <p><a href="/">Back to Home</a></p>
+
+</body>
+</html>
